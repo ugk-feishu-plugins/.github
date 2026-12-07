@@ -23,11 +23,10 @@
       "id": "codex-feishu-plugin",
       "name": "Codex Feishu",
       "agentTool": "Codex",
-      "repository": "https://github.com/mhgd3250905/codex-feishu-plugin",
+      "repository": "https://github.com/ugk-feishu-plugins/codex-feishu-plugin",
       "package": "aii-codex-feishu-plugin",
       "version": "0.3.25",
-      "status": "pending-transfer",
-      "note": "Still under the personal account. Transfer into this organization when convenient; update `repository` at the same time."
+      "status": "active"
     }
   ]
 }
