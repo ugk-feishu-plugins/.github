@@ -1,0 +1,33 @@
+{
+  "organization": "ugk-feishu-plugins",
+  "description": "Feishu bot plugins for agent tools. Each plugin binds one agent tool's sessions to Feishu bots and answers group @ mentions in thread.",
+  "plugins": [
+    {
+      "id": "ds-feishu-plugin",
+      "name": "DSH Feishu",
+      "agentTool": "DeepSeek Harness",
+      "repository": "https://github.com/ugk-feishu-plugins/ds-feishu-plugin",
+      "package": "@local/dsh-feishu",
+      "version": "1.2.1",
+      "status": "active",
+      "install": "Harness Plugins page -> Add plugin -> this repository's directory, or plugin_manager install_bundle with an absolute path.",
+      "highlights": [
+        "Pure Node long connection: hand-written pbbp2 codec, no bundled runtime",
+        "In-process delivery via Agent.followup(); wakes a session that is not on screen",
+        "Quote-reply attachments resolve from the parent message",
+        "Automatic acknowledgement in about 1 second",
+        "Chinese and English interface"
+      ]
+    },
+    {
+      "id": "codex-feishu-plugin",
+      "name": "Codex Feishu",
+      "agentTool": "Codex",
+      "repository": "https://github.com/mhgd3250905/codex-feishu-plugin",
+      "package": "aii-codex-feishu-plugin",
+      "version": "0.3.25",
+      "status": "pending-transfer",
+      "note": "Still under the personal account. Transfer into this organization when convenient; update `repository` at the same time."
+    }
+  ]
+}
