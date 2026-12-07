@@ -9,7 +9,7 @@
 | 插件 | Agent 工具 | 仓库 | 版本 | 状态 |
 |---|---|---|---|---|
 | **DSH Feishu** | DeepSeek Harness | [ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) | 1.2.1 | 活跃 |
-| Codex Feishu | Codex | [codex-feishu-plugin](https://github.com/mhgd3250905/codex-feishu-plugin) | 0.3.25 | 待转入本组织 |
+| Codex Feishu | Codex | [codex-feishu-plugin](https://github.com/ugk-feishu-plugins/codex-feishu-plugin) | 0.3.25 | 活跃 |
 
 机器可读版本见 [`registry.json`](./registry.json)。
 
